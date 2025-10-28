@@ -1,0 +1,10 @@
+1982, TRON,5.0
+1983, WarGames,5.0
+1995, Hackers,5.0
+1999, Pirates of Silicon Valley,5.0
+2010, The Social Network,5.0
+2013, Jobs,5.0
+2014, The Imitation Game,5.0
+2014, Ex Machina,5.0
+2016, Snowden,5.0
+2018, Ready Player One,5.0
